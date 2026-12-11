@@ -6,7 +6,7 @@ Public avatar images. Only public images belong here.
 |---|---|
 | `clarila/` | Factory stage senders on Discord, Clarila and Lenna. `clarila.png` is Tom Nook (Clarila), `lenna.png` is Isabelle (Lenna). |
 
-Each stage uses a different villager:
+Each stage and bot uses a different villager. The QA bot uses the QA stage face, because they do the same job.
 
 | File | Stage | Villager |
 |---|---|---|
@@ -29,3 +29,6 @@ Each stage uses a different villager:
 | `petri.png` | Learn | Petri |
 | `clarila.png` | Clarila | Tom Nook |
 | `lenna.png` | Lenna | Isabelle |
+| `mobile.png` | Mobile bot | Rocket |
+| `frontend.png` | Frontend bot | Julian |
+| `backend.png` | Backend bot | Cephalobot |
