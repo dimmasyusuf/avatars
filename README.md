@@ -4,6 +4,28 @@ Public avatar images. Only public images belong here.
 
 | Folder | Used by |
 |---|---|
-| `clarila/` | Devin Bots and Clarila Slack senders. `clarila.png` is Tom Nook (Clarila, CEO), `lenna.png` is Isabelle (Lenna), `pulse.png` is Audie (Pulse) |
+| `clarila/` | Factory stage senders on Discord, Clarila and Lenna. `clarila.png` is Tom Nook (Clarila), `lenna.png` is Isabelle (Lenna). |
 
-The 16 Devin Bot avatars in `clarila/` match the Bots: clarila (Clarila), watch, triage, plan, design, build, pr, qa, ship (Release), monitor, static (Infra), petri (Learn), audit, report, pulse, lenna.
+Each stage uses a different villager:
+
+| File | Stage | Villager |
+|---|---|---|
+| `watch.png` | Watch | Wolfgang |
+| `intake.png` | Intake | Fauna |
+| `triage.png` | Triage | Cherry |
+| `mitigate.png` | Mitigate | Apollo |
+| `design.png` | Design | Judy |
+| `plan.png` | Plan | Graham |
+| `capture.png` | Capture | Audie |
+| `build.png` | Build | Ribbot |
+| `pr.png` | PR | Raymond |
+| `review.png` | Review | Dobie |
+| `qa.png` | QA | Molly |
+| `ship.png` | Release | Whitney |
+| `monitor.png` | Monitor | Shep |
+| `audit.png` | Audit | Knox |
+| `report.png` | Report | Ken |
+| `pulse.png` | Pulse | Agent S |
+| `petri.png` | Learn | Petri |
+| `clarila.png` | Clarila | Tom Nook |
+| `lenna.png` | Lenna | Isabelle |
